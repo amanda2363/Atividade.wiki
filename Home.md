@@ -15,3 +15,5 @@ Para utilizar um sistema linux muitas vezes é nescessário fazer tarefas utiliz
 terminal. Segue abaixo os comandos básicos mais importantes para navegação em
 terminal. Mais comandos, ou comandos mais expecíficos, podem ser encontrados com
 uma rápida pesquisa online. 
+
+## Exemplos usados:
