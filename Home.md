@@ -61,3 +61,18 @@ Aqui estão algumas opções que você pode adicionar:
 * `-i` solicita a confirmação do sistema antes de excluir um arquivo.
 * `-f` permite que o sistema faça a remoção sem confirmação.
 * `-r` exclui arquivos e diretórios recursivamente.
+
+* `df [opções] [arquivo]`
+
+Por exemplo, digite o seguinte comando se quiser ver quanto espaço o atual diretório ocupa em um formato legível por humanos:
+
+`df -h`
+## Essas são algumas opções que você pode usar:
+
+O `df -m` exibe informações sobre o uso do sistema de arquivos em MBs.
+`df -k` exibe o uso do sistema de arquivos em KBs.
+`df -T` mostra o tipo de sistema de arquivos em uma nova coluna.
+
+* `top`
+Equivalente ao gerenciador de tarefas do Windows, o [comando top](https://www.hostinger.com.br/tutoriais/como-gerenciar-processos-no-linux-usando-linha-de-comando/) vai mostrar uma lista de processos que estão em execução e o quanto de CPU cada processo usa. Ele é muito útil para monitorar o uso dos recursos do sistema, especialmente para saber qual processo deve ser encerrado por consumir muitos recursos. Basta digitar top na CLI para executá-lo.
+
