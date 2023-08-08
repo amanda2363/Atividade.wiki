@@ -30,8 +30,13 @@ uma rápida pesquisa online.
 * `tac` nomedoarquivo.txt exibe o conteúdo do arquivo em ordem reversa.
 
 * Aqui está a sintaxe básica:
+
 `mkdir [opção] nome_do_diretório`
+
 Por exemplo, você deseja criar um diretório chamado Music:
+
 `mkdir Music`
+
 ### Para criar um novo diretório chamado Songs dentro de Music, use este comando:
+
 `mkdir Music/Songs`
