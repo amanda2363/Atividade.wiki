@@ -20,3 +20,7 @@ uma rápida pesquisa online.
 * Use `cd ..` (com dois pontos seguidos) para subir diretório acima
 * Use `cd ~` [username] para acessar o diretório inicial de outro usuário.
 * Use `cd–` (com um hífen) para mover para os diretórios anteriores.
+
+* `ls` -R vai listar todos os arquivos nos subdiretórios.
+* `ls` -a vai mostrar todos os arquivos ocultos.
+* `ls` -lh vai listar todos os tamanhos de arquivos em formatos fáceis, como MB, GB ou TB.
