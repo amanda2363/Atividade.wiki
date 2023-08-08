@@ -40,3 +40,24 @@ Por exemplo, você deseja criar um diretório chamado Music:
 ### Para criar um novo diretório chamado Songs dentro de Music, use este comando:
 
 `mkdir Music/Songs`
+
+O comando `mkdir` aceita muitas opções, como:
+
+* `-p` ou `–parents` cria um diretório entre duas pastas existentes. Por exemplo, `mkdir -p Music/2020/Songs` criará o novo diretório “2020”.
+* `-m` define as permissões do arquivo. Por exemplo, para criar um diretório com permissões completas de leitura, gravação e execução para todos os usuários, digite mkdir -m777 nome_do_diretório.
+* `-v` imprime uma mensagem para cada diretório criado.
+
+
+## Aqui está a sintaxe geral:
+
+`rm nome_do_arquivo`
+
+Para remover vários arquivos, digite o seguinte comando:
+
+`rm nome_do_arquivo1 nome_do_arquivo2 nome_do_arquivo3`
+
+Aqui estão algumas opções que você pode adicionar:
+
+* `-i` solicita a confirmação do sistema antes de excluir um arquivo.
+* `-f` permite que o sistema faça a remoção sem confirmação.
+* `-r` exclui arquivos e diretórios recursivamente.
